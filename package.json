@@ -1,0 +1,14 @@
+{
+  "name": "fastmarkdown-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=26.12.1 || >=24.22.1 <25.0.0 || >=22.23.4 <23.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --dir apps/desktop dev",
+    "build": "pnpm --dir apps/desktop build",
+    "tauri:dev": "pnpm --dir apps/desktop tauri dev",
+    "tauri:build": "pnpm --dir apps/desktop tauri build"
+  }
+}

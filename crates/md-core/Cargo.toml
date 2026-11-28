@@ -1,0 +1,21 @@
+[package]
+name = "md-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rusqlite = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+sha2 = { workspace = true }
+uuid = { workspace = true }
+walkdir = { workspace = true }
+globset = { workspace = true }
+notify = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }
+thiserror = { workspace = true }
+base64 = { workspace = true }
+tempfile = { workspace = true }

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="180" rx="12" fill="url(#bg)"/>
+  <circle cx="110" cy="90" r="45" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="2"/>
+  <text x="110" y="95" fill="#e0f2fe" font-family="sans-serif" font-size="14" text-anchor="middle">Prior x₀ ~ N(0, I)</text>
+  <path d="M 165 75 Q 300 40 435 75" fill="none" stroke="#818cf8" stroke-width="3" stroke-dasharray="6,4"/>
+  <path d="M 165 90 L 435 90" fill="none" stroke="#34d399" stroke-width="3"/>
+  <text x="300" y="118" fill="#6ee7b7" font-family="sans-serif" font-size="13" text-anchor="middle">Optimal Transport Straight Path x_t = (1-t)x₀ + t x₁</text>
+  <circle cx="490" cy="90" r="45" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="2"/>
+  <text x="490" y="95" fill="#d1fae5" font-family="sans-serif" font-size="14" text-anchor="middle">Data x₁ ~ p_data</text>
+</svg>

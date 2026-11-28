@@ -1,0 +1,17 @@
+[package]
+name = "md-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mdnotes"
+path = "src/main.rs"
+
+[dependencies]
+md-core = { path = "../md-core" }
+md-mcp = { path = "../md-mcp" }
+clap = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tempfile = { workspace = true }

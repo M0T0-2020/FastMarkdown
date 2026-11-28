@@ -1,0 +1,35 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Node / pnpm / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Tauri generated schemas
+apps/desktop/src-tauri/gen/schemas/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local AI agent skills
+.agents/
+
+# Environment, logs, and local databases
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Editors / IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
