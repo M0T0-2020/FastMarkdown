@@ -46,6 +46,9 @@ cargo test --workspace
 # 3. CLI (`mdnotes`) および MCP サーバーのリリースビルド
 cargo build --release -p md-cli -p md-mcp
 
+# (推奨) `mdnotes` コマンドを PATH (`~/.cargo/bin`) にインストール（MCP 設定用）
+cargo install --path crates/md-cli
+
 # 4. フロントエンド (React + Vite) のビルド
 pnpm build
 
@@ -84,15 +87,17 @@ pnpm tauri:build
 
 ## 5. 外部コーディングエージェント (MCP) 接続設定
 
-Codex、Antigravity、Claude Code などの MCP 設定ファイルに以下を追加することで、`search_notes`, `read_note`, `list_categories`, `list_notes`, `get_note_metadata`, `get_related_notes`, `sync_index`, `open_note` の各ツールが利用可能になります。
+まず `cargo install --path crates/md-cli` で `mdnotes` を `PATH`（通常 `~/.cargo/bin`）にインストールします。その後、Codex、Antigravity、Claude Code などの MCP 設定ファイルに以下を追加することで、`search_notes`, `read_note`, `list_categories`, `list_notes`, `get_note_metadata`, `get_related_notes`, `sync_index`, `open_note` の各ツールが利用可能になります。
 
 ```json
 {
   "mcpServers": {
     "mdnotes": {
-      "command": "/Users/kanoumotoharu/Documents/applications/FastMarkdown/target/release/mdnotes",
+      "command": "mdnotes",
       "args": ["mcp-stdio"]
     }
   }
 }
 ```
+
+> **Note:** macOS などの GUI クライアントで `~/.cargo/bin` に `PATH` が通らない場合や、`cargo install` を行わずリポジトリ内バイナリを直接使う場合は、`"command"` に絶対パスを指定してください（例: `which mdnotes` で確認したパス、または `<FastMarkdownのクローン先>/target/release/mdnotes`）。

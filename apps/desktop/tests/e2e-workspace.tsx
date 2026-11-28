@@ -1870,7 +1870,7 @@ async function runE2E() {
     {
       id: currentRootId,
       display_name: "論文2026下期",
-      canonical_path: "/Users/kanoumotoharu/Downloads/2026-paper/論文2026下期",
+      canonical_path: "/Users/example/Downloads/2026-paper/論文2026下期",
       enabled: true,
       read_only: true,
       mcp_exposed: true,
@@ -1882,7 +1882,7 @@ async function runE2E() {
     {
       id: currentRootId === "root-docs" ? "root-research" : "root-docs",
       display_name: "news-swipe",
-      canonical_path: "/Users/kanoumotoharu/Documents/applications/news-swipe",
+      canonical_path: "/Users/example/Documents/applications/sample-workspace",
       enabled: true,
       read_only: true,
       mcp_exposed: true,

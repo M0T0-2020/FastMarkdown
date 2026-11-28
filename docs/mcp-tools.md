@@ -4,11 +4,13 @@
 
 ### Codex / Claude Code / Antigravity 設定例 (`mcp_config.json`)
 
+あらかじめ `cargo install --path crates/md-cli` で `mdnotes` を `PATH`（通常 `~/.cargo/bin`）にインストールしておきます（GUI クライアント等で `PATH` が引き継がれない場合は、`"command"` に `/path/to/FastMarkdown/target/release/mdnotes` などの絶対パスを指定してください）。
+
 ```json
 {
   "mcpServers": {
     "mdnotes": {
-      "command": "/path/to/mdnotes",
+      "command": "mdnotes",
       "args": ["mcp-stdio"]
     }
   }
